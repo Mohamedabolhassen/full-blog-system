@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # My Blog
 
 An Arabic educational blog built with Laravel, featuring articles about web development and technology. The interface supports right-to-left (RTL) layout and uses Bootstrap 5 and the Cairo font.
