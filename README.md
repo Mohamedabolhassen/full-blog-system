@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # My Blog
 
 An Arabic educational blog built with Laravel, featuring articles about web development and technology. The interface supports right-to-left (RTL) layout and uses Bootstrap 5 and the Cairo font.
@@ -62,3 +63,6 @@ An Arabic educational blog built with Laravel, featuring articles about web deve
 `BlogContentSeeder` adds four Arabic articles about Laravel, n8n, SDLC, and Backend, along with their images and sample comments with Faker-generated Arabic names. It uses the first existing user as the author and creates a sample user only if no users exist. The seeder can be run again safely: it does not delete existing data and avoids duplicating the posts and comments it creates.
 
 The sample images are in `public`: `Laravel.jfif`, `n8n.png`, `sdlc.jfif`, and `back-end.png`.
+=======
+# full-blog-system
+>>>>>>> e81970254880cec0bdbc11db193ef55628ffd1f2
