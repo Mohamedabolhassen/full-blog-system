@@ -8,6 +8,8 @@ An Arabic educational blog built with Laravel, featuring articles about web deve
 
 ## Features
 
+- Authentication using Laravel Breeze.
+- Email testing using Mailpit to capture and inspect outgoing emails during development.
 - Browse posts, search by title, and explore posts by category or author.
 - Create, update, and delete posts; authors can manage only their own posts.
 - Featured posts, recent posts, and popular posts ranked by likes.
