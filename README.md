@@ -1,6 +1,9 @@
 
 # My Blog
-
+---
+## 🔗 Previous Version
+Check out the previous version:
+ [My Blog - Version 1](https://github.com/Mohamedabolhassen/blog-system/tree/main)
 An Arabic educational blog built with Laravel, featuring articles about web development and technology. The interface supports right-to-left (RTL) layout and uses Bootstrap 5 and the Cairo font.
 
 ![Project Screenshot](public/logo-light-bg.png)
