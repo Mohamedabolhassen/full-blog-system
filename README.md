@@ -3,7 +3,8 @@
 
 An Arabic educational blog built with Laravel, featuring articles about web development and technology. The interface supports right-to-left (RTL) layout and uses Bootstrap 5 and the Cairo font.
 
-![Blog UI design](public/Arabic%20Blog%20UI%20Design%20System%20logo-light-bg.png)
+![Project Screenshot](public/images/logo-light-bg.png)
+
 
 ## Features
 
